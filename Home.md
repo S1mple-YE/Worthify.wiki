@@ -1,9 +1,3 @@
-# Worthify Wiki 
-
-This file is a ready-to-paste wiki pack for the **Worthify** project.
-You can paste each section into a separate GitHub Wiki page (or keep it as one page).
-
----
 
 ## Home
 
