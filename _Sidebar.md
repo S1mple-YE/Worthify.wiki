@@ -1,14 +1,12 @@
-### 📖 Documentation
-* [[Home]]
-* [[Commands & Permissions|Commands-&-Permissions]]
-* [[Configuration]]
+# Worthify Wiki
 
----
-
-### 🔗 Quick Links
-* [📥 Download on Modrinth](https://modrinth.com/project/worthify)
-* [🐞 Bug Reports](https://github.com/S1mple-YE/Worthify/issues)
-* [⭐ Star on GitHub](https://github.com/S1mple-YE/Worthify)
-
----
-*Version: 1.0.0*
+- [Home](Home)
+- [Installation](Installation)
+- [Commands](Commands)
+- [Permissions](Permissions)
+- [Configuration](Configuration)
+- [Worth Multiplier](Worth-Multiplier)
+- [Update Checker & Auto-Updater](Update-Checker-&-Auto-Updater)
+- [Building from Source](Building-from-Source)
+- [FAQ](FAQ)
+- [License](License)
