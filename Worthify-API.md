@@ -1,5 +1,3 @@
-# Worthify API
-
 Worthify exposes a small public API for other plugins via Bukkit `ServicesManager`, and also fires a Bukkit event whenever Worthify performs a sell.
 
 ## Getting the API
